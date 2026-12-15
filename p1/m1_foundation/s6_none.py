@@ -5,7 +5,7 @@ https://github.com/egalli64/pyco
 
 Module 1 - Foundation
 
-Variables - None
+None
 """
 # 1. x is bound to an integer object
 x = 42

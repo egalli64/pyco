@@ -6,7 +6,7 @@ Verified on Python 3.15 - <https://www.python.org/downloads/>
 
 ### 1.1 - [Foundation](p1/m1_foundation/README.md)
 
-- IO: print() and input()
+- Basic IO operations
 - Variables
 - Objects and types
 - Dynamic typing and None
