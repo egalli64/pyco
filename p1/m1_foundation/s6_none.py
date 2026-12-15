@@ -7,31 +7,33 @@ Module 1 - Foundation
 
 Variables - None
 """
-
-# x is referencing an int object with 42 as value
+# 1. x is bound to an integer object
 x = 42
 print("The value of x is", x, end=", ")
+# noinspection string-conversion-without-dunder-method
 print("and its type is", type(x))
 
-# no "actual" value associated to x
+# 2. rebind x to None - the special object representing the absence of a value
 x = None
 
 print("Now the value of x is", x, end=", ")
+# noinspection string-conversion-without-dunder-method
 print("and its type is", type(x))
 
-# in a boolean context, None is considered False
+# 3. in a boolean context, None is considered False
 if not x:
-    print("The object referenced by x is falsy (it could be None)")
+    print("The object bound to x is falsy (it could be None)")
 
-
-# preferred way to check against None
+# 4. "is" is the preferred way to check against None
 if x is None:
-    print("The object referenced by x is None")
+    print("The object bound to x is None")
 
-# this works too, but checking the id is more robust, clean, and efficient
+# 5. "==" works too, but is not considered idiomatic
+# noinspection PyComparisonWithNone
 if x == None:
     print("The equality comparison of x against None succeed")
 
+# 6. None is a singleton
 y = None
-if x == y and x is y:
-    print("None is None, in every possible way")
+if x is y:
+    print("x and y are bound to the same object (None)")
