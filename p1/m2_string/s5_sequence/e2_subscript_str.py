@@ -7,21 +7,19 @@ Module 2 - String
 
 Sequence - the operator []
 """
+a_string = "Welcome to Python's world"
+print("A string:", a_string)
 
-# a string is a sequence
-str = "welcome to Python's world"
-print("A string:", str, end="\n\n")
+# positive and negative indexing for the first character
+print(f"Its first character (index = 0) is '{a_string[0]}'")
+print(f"Same (index = -len): '{a_string[-len(a_string)]}'")
 
-# the operator []
-print(f"Its first char (index = 0) is '{str[0]}'")
-print(f"Same (index = -len): '{str[-len(str)]}'")
-print()
+# negative and positive indexing for the last character
+print(f"Its last character (index = -1) is '{a_string[-1]}'")
+print(f"Same (len - 1): '{a_string[len(a_string) - 1]}'")
 
-print(f"Its last char (index = -1) is '{str[-1]}'")
-print(f"Same (len - 1): '{str[len(str) - 1]}'")
-print()
-
+# if the index is out of bound, an IndexError is raised
 try:
-    print("The char at index 42 is:", str[42])
-except IndexError as ex:
-    print(ex)
+    print("The char at index 42 is:", a_string[42])
+except IndexError as e:
+    print("IndexError:", e)
