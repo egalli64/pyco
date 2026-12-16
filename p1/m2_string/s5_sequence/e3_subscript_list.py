@@ -7,26 +7,22 @@ Module 2 - String
 
 Sequence - the operator [] on list
 """
+a_list = ["bob", "tom", "kim", "tim"]
+print("A list:", a_list)
 
-# a list is a sequence, too
-lis = ["bob", "tom", "kim", "tim"]
-print("A list:", lis, end="\n\n") # same as: print(f"A list {lis}\n")
+# positive and negative indexing for the first element
+print(f"Its first element (index = 0) is '{a_list[0]}'")
+print(f"Same (index = -len): '{a_list[-len(a_list)]}'")
 
-# the operator []
-print(f"Its first element (index = 0) is '{lis[0]}'")
-print(f"Same (index = -len): '{lis[-len(lis)]}'")
-print()
+print(f"Its last element (index = -1) is '{a_list[-1]}'")
+print(f"Same (len - 1): '{a_list[len(a_list) - 1]}'")
 
-print(f"Its last element (index = -1) is '{lis[-1]}'")
-print(f"Same (len - 1): '{lis[len(lis) - 1]}'")
-print()
+# a list of string is a sequence of sequences
+print(f"The first character in the first element of {a_list} is '{a_list[0][0]}'")
+print(f"The last character in the last element of {a_list} is '{a_list[-1][-1]}'")
 
-# a list of string is a sequence of sequences!
-print(f"The first char in the first element of {lis} is", lis[0][0])
-print(f"The last char in the last element of {lis} is", lis[-1][-1])
-print()
-
+# if the index is out of bound, an IndexError is raised
 try:
-    print("The element at index 42 is:", lis[42])
-except IndexError as ex:
-    print(ex)
+    print("The element at index 42 is:", a_list[42])
+except IndexError as e:
+    print("IndexError:", e)
