@@ -5,27 +5,23 @@ https://github.com/egalli64/pyco
 
 Module 2 - String
 
-Sequences - slice on tuple
+Sequences - slice on immutable sequence (tuple)
 """
-
-# a tuple
 friends = ("bob", "tom", ["kim", "karen", "krug"], "abe", "luc")
-print("A list:", friends)
-print()
+print(f"A tuple: {friends}")
 
-# A slice with start and stop: tom, [...]
-print("Plain slice [1..3):", end=" ")
-slice = friends[1:3]
-print(slice)
+# slicing a tuple produces a new tuple (shallow copy): tom, ["kim", ...]
+a_slice = friends[1:3]
+print(f"Plain slice [1..3): {a_slice}")
 
-# Can't assign a new reference to a tuple element
+# tuples are immutable: trying rebinding an element slot raises TypeError
 try:
-    slice[0] = "tim"
-except:
-    print("Assign to a tuple leads to a TypeError")
+    a_slice[0] = "tim"
+except TypeError as e:
+    print(f"TypeError: {e}")
 
-# A list is mutable, even if it is defined in a tuple
-slice[1][0] = "kimi"
-print("Changing kim to kimi:", slice)
+# slices share references to the same object, if the object is mutable (as a list), it could be changed
+a_slice[1][0] = "kimi"
+print(f"Changing kim to kimi in the slice: {a_slice}")
 # Both friends and slice refer to the same object
-print("The change is seen also in the original tuple!", friends[2])
+print(f"The change is also visible in the original tuple: {friends}")
