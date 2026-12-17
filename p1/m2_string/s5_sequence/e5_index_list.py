@@ -7,18 +7,15 @@ Module 2 - String
 
 Sequence - index() on list
 """
+a_list = ["bob", "tom", "kim", "tim"]
+print("A list:", a_list)
 
-# a list is a sequence, too
-lis = ["bob", "tom", "kim", "tim"]
-print("A list:", lis, end="\n\n")
-
-# looking for a value in a list
-# notice that we can't predict the iteration order in a set
-for target in {"tim", "zoe", "abe"}:
+# searching for an element in a list
+for target in ("tim", "zoe"):
     print("Searching for", target, end=" ... ")
     try:
-        pos = lis.index(target)
+        # index() raises a ValueError if the element is not found
+        pos = a_list.index(target)
         print("found at", pos)
-    except ValueError as ex:
-        print(ex)
-print()
+    except ValueError as e:
+        print(e)
