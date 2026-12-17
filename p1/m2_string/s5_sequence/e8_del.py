@@ -5,28 +5,25 @@ https://github.com/egalli64/pyco
 
 Module 2 - String
 
-Mutable sequence - del statement
+Immutable vs. mutable sequence - 'del' statement
 """
+a_string = "Welcome to Python's world"
+print("A string:", a_string)
 
-# a string is a sequence
-str = "welcome to Python's world"
-print("A string:", str)
-
-# strings are immutable sequences, do not support del on their elements
+# strings are immutable sequences, so item deletion raises TypeError
 try:
-    del str[2]
-except TypeError as ex:
-    print(ex)
+    del a_string[2]
+except TypeError as e:
+    print(f"TypeError: {e}\n")
 
-# lists are mutable sequences, do support del on their elements
-lis = ["bob", "tom", "kim", "tim"]
-print("\nA list:", lis)
+# list is a mutable sequence, it supports 'del'
+a_list = ["bob", "tom", "kim", "tim"]
+print("A list:", a_list)
 
-del lis[2]
-print("After deleting element in position 2:", lis)
-
-print("\nBe careful with index value:", end=" ")
+del a_list[2]
+print("After deleting the element in position 2:", a_list)
+print("Be careful with indices ...", end=" ")
 try:
-    del lis[42]
-except IndexError as ex:
-    print(ex)
+    del a_list[42]
+except IndexError as e:
+    print(f"IndexError: {e}")
