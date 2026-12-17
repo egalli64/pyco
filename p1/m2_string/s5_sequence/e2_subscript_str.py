@@ -23,3 +23,9 @@ try:
     print("The char at index 42 is:", a_string[42])
 except IndexError as e:
     print("IndexError:", e)
+
+# item assignment via [] works on mutable sequences, but raises TypeError on strings
+try:
+    a_string[0] = "X"
+except TypeError as e:
+    print("TypeError:", e)

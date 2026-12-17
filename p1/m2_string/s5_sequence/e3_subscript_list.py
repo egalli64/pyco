@@ -26,3 +26,7 @@ try:
     print("The element at index 42 is:", a_list[42])
 except IndexError as e:
     print("IndexError:", e)
+
+# item assignment via [] modifies a mutable sequence in place
+a_list[0] = "joe"
+print("Update list:", a_list)
