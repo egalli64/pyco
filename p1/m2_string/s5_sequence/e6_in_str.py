@@ -5,20 +5,15 @@ https://github.com/egalli64/pyco
 
 Module 2 - String
 
-Sequence - in operator
+Sequence - "in" operator
 """
+a_string = "Welcome to Python's world"
+print("A string:", a_string)
 
-# a string is a sequence
-str = "welcome to Python's world"
-print("A string:", str, end="\n\n")
+# check if a substring is in the string
+if "elc" in a_string:
+    print("substring found")
 
-# operator (not) in
-if "elc" in str:
-    print("'elc' is in")
-else:
-    print("Unexpected!")
-
-if "k" not in str:
-    print("'k' is not in")
-else:
-    print("Unexpected!")
+# check if a substring is not in the string
+if "k" not in a_string:
+    print("substring not present")
