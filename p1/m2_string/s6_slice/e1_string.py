@@ -7,41 +7,29 @@ Module 2 - String
 
 Sequences - slice on string
 """
+a_string = "slartibartfast"
+print(f"A string: '{a_string}'\n")
 
-# a string
-name = "slartibartfast"
-print("A string:", name)
-print()
+# start and stop: -lar--...
+print(f"Plain slice [1..4): '{a_string[1:4]}'")
 
-# Giving slice start and stop: -lar--...
-print("Plain slice [1..4):", end=" ")
-print(name[1:4])
+# implicit start: sla--
+print(f"Implicit start [0..3): '{a_string[:3]}'")
 
-# Giving only slice stop: sla--
-print("Implicit start from zero [0..3):", end=" ")
-print(name[:3])
+# implicit stop: ---rti...
+print(f"Implicit stop [3..len(a_string)]: '{a_string[3:]}'")
 
-# Giving only slice start: ---rti...
-print("Implicit stop to the end [3..len(name)]:", end=" ")
-print(name[3:])
+# negative start with implicit stop: ...--ast
+print(f"Negative start, implicit stop: [-3..len(a_string)] '{a_string[-3:]}'")
 
-# Giving only slice start (negative): ...--ast
-print("Implicit stop to the end, negative start: [-3..len(name)]", end=" ")
-print(name[-3:])
+# negative step reverses the string: tsaf...
+print(f"Reverse with step -1: '{a_string[::-1]}'")
 
-# Giving only the step, start from end tsaf...
-print("Implicit start/stop, reverse the string:", end=" ")
-print(name[::-1])
+# step 2, starting from 0: s-a-t-...
+print(f"Every second character from index 0: '{a_string[::2]}'")
 
-# Giving only the step, skip every second char s-a-t-...
-print("Implicit start/stop, alternate from first:", end=" ")
-print(name[::2])
-
-# Giving start and step, skip every first char -l-r-i...
-print("Implicit stop, alternate from second:", end=" ")
-print(name[1::2])
+# step 2, starting from 1: -l-r-i...
+print(f"Every second character from index 1: '{a_string[1::2]}'")
 
 # No exception on slicing
-print("Wrong interval, empty slice:", end=" ")
-print(f"'{name[42:18]}'")
-print()
+print(f"Bad interval leads to an empty slice: '{a_string[42:18]}'")
