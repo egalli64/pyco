@@ -5,20 +5,14 @@ https://github.com/egalli64/pyco
 
 Module 2 - String
 
-Sequence - in operator for list
+Sequence - "in" operator on a list
 """
+a_list = ["bob", "tom", "kim", "tim"]
+print("A list:", a_list)
 
-# a list is a sequence, too
-lis = ["bob", "tom", "kim", "tim"]
-print("A list:", lis, end="\n\n")
+# check if an element is in the list
+if "tom" in a_list:
+    print("element found")
 
-# operator (not) in
-if "tom" in lis:
-    print("'tom' is in")
-else:
-    print("Unexpected!")
-
-if "zoe" not in lis:
-    print("'zoe' is not in")
-else:
-    print("Unexpected!")
+if "zoe" not in a_list:
+    print("element not present")
