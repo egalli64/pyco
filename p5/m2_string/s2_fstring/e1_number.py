@@ -9,8 +9,17 @@ F-string formatting - number
 """
 import math
 
-# rounding
+# set precision
 print(f"A pi approximation: {math.pi:.5f}")
+
+# dynamically set precision
+for precision in range(5):
+    print(f"{math.pi:.{precision}f}")
+
+# alternative dynamically set precision
+for i in range(5):
+    precision = f".{i}f"
+    print(f"{math.pi:{precision}}")
 
 # padding and alignment
 print(f"Left aligned:   _{math.pi:<21}_")
