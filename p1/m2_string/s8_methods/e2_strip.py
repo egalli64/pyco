@@ -7,13 +7,16 @@ Module 2 - String
 
 Methods - strip
 """
+a_string = "  Welcome to Python's world!  "
+print(f"A string: '{a_string}'")
 
-# A string
-s = "  welcome to python!  "
-print(f"A string: '{s}'")
+print(f"Left strip: '{a_string.lstrip()}'")
+print(f"Right strip: '{a_string.rstrip()}'")
+print(f"Full strip: '{a_string.strip()}'")
 
-print(f"Left strip: '{s.lstrip()}'")
-print(f"Right strip: '{s.rstrip()}'")
-print(f"Full strip: '{s.strip()}'")
+print(f"Original string is still: '{a_string}'")
 
-print(f"Original string is still: '{s}'")
+# we can pass in the optional chars parameter the characters to be stripped (as it was a set)
+banner = "***=== Welcome! ===***"
+chars = "*= "
+print(f"Banner: '{banner}', chars: '{chars}', stripped: '{banner.strip(chars)}'")
