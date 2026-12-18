@@ -5,26 +5,24 @@ https://github.com/egalli64/pyco
 
 Module 2 - String
 
-Sequences - del on slice
+Sequences - 'del' on slice
 """
-# a string is a sequence
-str = "welcome to Python's world"
-print("A string:", str)
-# a list is a sequence, too
-lis = ["bob", "tom", "kim", "tim"]
-print("A list:", lis)
-print()
+a_string = "slartibartfast"
+print("A string:", a_string)
 
-# strings are immutable sequences
+# strings are immutable sequences, slice deletion raises TypeError
 try:
-    del str[1:3]
-except TypeError as ex:
-    print(ex)
+    del a_string[1:3]
+except TypeError as e:
+    print("TypeError:", e)
 
-# lists are mutable sequences
-del lis[1:3]
-print("After slice del on the mutable sequence:", lis)
+a_list = ["bob", "tom", "kim", "tim"]
+print("A list:", a_list)
 
-# wrong indices mean do not delete anything
-del lis[42:25]
-print("After wrong slice del on the mutable sequence (nothing to delete):", lis)
+# lists are mutable sequences, slice deletion removes items in place
+del a_list[1:3]
+print("After slice 'del' on the mutable sequence:", a_list)
+
+# bad indices in slice lead to no match, no error, no effect
+del a_list[42:25]
+print("After bad slice 'del' (no changes):", a_list)
