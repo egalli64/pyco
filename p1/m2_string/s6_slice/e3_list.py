@@ -7,20 +7,16 @@ Module 2 - String
 
 Sequences - slice on list
 """
-
-# a list
 friends = ["bob", "tom", "kim", "abe", "luc"]
-print("A list:", friends)
-print()
+print(f"A list: {friends}")
 
-# A slice with start and stop: tom, kim
-print("Plain slice [1..3):", end=" ")
-slice = friends[1:3]
-print(slice)
+# slicing a list produces a new list (shallow copy): tom, kim
+a_slice = friends[1:3]
+print(f"A slice [1..3): {a_slice}")
 
-# A list is mutable, changing a reference in the slice ...
-slice[0] = "tim"
-print(slice)
+# rebinding an element in the new list affects only the slice ...
+a_slice[0] = "tim"
+print(f"A change in the slice: {a_slice}")
 
-# ... leaves the original sequence unchanged!
-print("The change is not seen in the original tuple!", friends[1])
+# ... leaving the original list unchanged
+print(f"There is no change in the original list: {friends}")
