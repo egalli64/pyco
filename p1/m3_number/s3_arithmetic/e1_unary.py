@@ -3,7 +3,7 @@ Python Course - Part 1
 
 https://github.com/egalli64/pyco
 
-Module 2 - Numbers and operators
+Module 3 - Numeric types
 
 Arithmetic operators - unary
 """
@@ -12,24 +12,24 @@ x = 4
 print("x is", x)
 
 y = +x
-print(" if y = +x, its value is", y)  # 4
+print("  If y = +x, its value is", y)  # 4
 y = -x
-print(" if y = -x, its value is", y)  # -4
+print("  If y = -x, its value is", y)  # -4
 
 # on float
 x = 4.2
 print("x is", x)
 
 y = +x
-print(" if y = +x, its value is", y)  # 4.2
+print("  If y = +x, its value is", y)  # 4.2
 y = -x
-print(" if y = -x, its value is", y)  # -4.2
+print("  If y = -x, its value is", y)  # -4.2
 
-# on bool
+# on bool (promotes to int)
 x = True
 print("x is", x)
 
 y = +x
-print(" if y = +x, its value is", y)  # 1
+print("  If y = +x, its value is", y)  # 1
 y = -x
-print(" if y = -x, its value is", y)  # -1
+print("  If y = -x, its value is", y)  # -1
