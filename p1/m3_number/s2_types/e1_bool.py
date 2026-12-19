@@ -3,19 +3,18 @@ Python Course - Part 1
 
 https://github.com/egalli64/pyco
 
-Module 2 - Numbers and operators
+Module 3 - Numeric types
 
-Numeric types
-Boolean: bool
+Boolean (bool)
 """
 flag = False
-print("flag is", flag, type(flag))
+print(f"flag value is {flag}, is its type 'bool'? {isinstance(flag, bool)}")
 
-flag = True
-print("now flag is", flag)
+# bool is a subclass of int: True behaves as 1, False as 0 in arithmetic
+print("Is flag also an 'int'?", isinstance(flag, int))
+print("Multiplying True by 1 gives", True * 1)
+print("Multiplying False by 1 gives", False * 1)
 
-print("True is 1, in numeric context:", 42 * True)
-print("False is 0:", 42 * False)
-
-print("Cast to boolean, any non-zero number is True:", bool(42) == True)
-print("Cast to boolean, zero is False:", bool(0.0) == False)
+# Truthiness / casting to bool
+print("Cast to boolean, any non-zero number is True:", bool(42))
+print("Cast to boolean, zero is False:", bool(0.0))
