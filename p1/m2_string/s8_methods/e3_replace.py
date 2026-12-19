@@ -7,12 +7,13 @@ Module 2 - String
 
 Methods - replace
 """
+a_string = "Welcome to Python's world"
 
-# A string
-s = "Welcome to Python World"
-print("The original string:", s)
+print("The original string:", a_string)
 
+print("Replacing 'Python' with 'Programming':", a_string.replace("Python", "Programming"))
+print("Replacing 'o' with '_':", a_string.replace("o", "_"))
+print("Replacing 'o' with '' (remove):", a_string.replace("o", ""))
 
-print("Replacing 'Python' with 'Programming':", s.replace("Python", "Programming"))
-print("Replacing 'o' with '_':", s.replace("o", "_"))
-print("Replacing 'o' with '' (remove):", s.replace("o", ""))
+# the optional count parameter limits how many occurrences are replaced from the beginning
+print(f"Replace first twos 'o' only: {a_string.replace('o', '_', 2)}")
