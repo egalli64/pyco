@@ -3,31 +3,31 @@ Python Course - Part 1
 
 https://github.com/egalli64/pyco
 
-Module 2 - Numbers and operators
+Module 3 - Numeric types
 
-Assignments - statement and expression
+Assignment - statement and expression
 """
 # The assignment statement
 a = 2
 b = 3
 
 x = a
-print("x is", a)
+print("x is", x)
 
-# The simple assignment of a value to more variables works fine
+# Chained assignment - fine for immutable values like numbers
 x = y = b
 print(f"Assigning a value to x ({x}) and y ({y})")
 
-# But assigning a value to a variable and use it in an expression does not work
+# Assignment is a statement, not an expression: this is a SyntaxError
 # x = 30 + (y = 12)
 
-# The assignment expression allows it
+# Assignment expression (walrus operator) binds and returns a value
 x = b + (y := a)
 print(f"Assigning values to x ({x}) and y ({y})")
 
-# The walrus used as a statement won't compile, it requires parentheses
+# Standalone walrus without parentheses raises a SyntaxError
 # x := a
 
-# Ugly and useless
-(x := a)
-print("x is", a)
+# Ugly and rarely useful as a standalone statement
+(x := a)  # type: ignore
+print("Now x is", x)
