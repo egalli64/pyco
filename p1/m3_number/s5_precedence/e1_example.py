@@ -3,7 +3,7 @@ Python Course - Part 1
 
 https://github.com/egalli64/pyco
 
-Module 2 - Numbers and operators
+Module 3 - Numeric types
 
 Operator precedence and association
 """
