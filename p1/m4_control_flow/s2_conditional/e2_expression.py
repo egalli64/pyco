@@ -5,22 +5,20 @@ https://github.com/egalli64/pyco
 
 Module 4 - Control Flow
 
-Conditional expression
+Conditional expression: if ... else
 """
-
 import random
 
-# a float in [0.0 .. 1.0)
 value = random.random()
-print(f"Different behavior accordingly to the random value {value}\n")
+print(f"Different behavior according to a random value in [0.0 ... 1.0): {value}\n")
 
 # using the conditional expression
 description = "low" if value < 0.5 else "high"
-print(f"The value is {description}")
+print("The value is", description)
 
 # same, but using a plain if - else
 if value < 0.5:
-    description = "close enough to zero"
+    description = "low"
 else:
-    description = "close enough to one"
-print(f"The value is {description}")
+    description = "high"
+print("The value is", description)
