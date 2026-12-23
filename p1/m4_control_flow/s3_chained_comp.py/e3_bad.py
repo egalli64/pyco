@@ -7,22 +7,17 @@ Module 4 - Control Flow
 
 Chained comparisons - unreadability
 """
+a, b, c = 3, 5, 4
 
-a = 3
-b = 5
-c = 4
+print(f"Check if {a} is positive, {a} is not equal to {b}, and {b} is greater than {c}")
+print("All three conditions must hold\n")
 
-print(f"Check if {a} is positive, {a} is not equal {b}, and {b} is greater than {c}")
-print("All the three condition should hold")
-
-print("Plain check", end=" ... ")
 if a > 0 and a != b and b > c:
-    print("the triplet is good")
+    print(f"The triplet {a}, {b}, {c} is accepted (classic - more readable)")
 else:
-    print("unexpected")
+    print(f"The triplet {a}, {b}, {c} is not accepted (classic - more readable)")
 
-print("Chained comparisons (don't do it!)", end=" ... ")
 if 0 < a != b > c:
-    print("the triplet is good")
+    print(f"The triplet {a}, {b}, {c} is accepted (chained - unreadable)")
 else:
-    print("unexpected")
+    print(f"The triplet {a}, {b}, {c} is not accepted (chained - unreadable)")
