@@ -23,6 +23,6 @@ print(f"This is an open curly brace '{{' and this is a close one '}}'")
 print(f"Formatting pi to five decimal places: {math.pi:.5f}")
 
 # 4. dynamically set precision
+precision = 5
 print("Setting precision dynamically:")
-for precision in range(5):
-    print(f"Precision {precision}: {math.pi:.{precision}f}")
+print(f"Precision {precision}: {math.pi:.{precision}f}")

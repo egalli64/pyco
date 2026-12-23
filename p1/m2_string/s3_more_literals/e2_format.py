@@ -23,10 +23,10 @@ print("This is an open curly brace '{' and this is a close one '}'")
 print("Formatting pi to five decimal places: {:.5f}".format(math.pi))
 
 # 4. dynamically set precision
-print("Setting precision dynamically:")
-for precision in range(5):
-    # nested replacement fields, identified by index: {0} is math.pi, {1} is precision
-    print("{0:.{1}f}".format(math.pi, precision))
+precision = 5
+print("Setting precision dynamically", end=": ")
+# nested replacement fields, identified by index: {0} is math.pi, {1} is precision
+print("{0:.{1}f}".format(math.pi, precision))
 
 # 5. a format string can be stored and reused
 template = "Hello, {}! You are {} years old."
