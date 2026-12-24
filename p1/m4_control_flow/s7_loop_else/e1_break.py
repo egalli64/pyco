@@ -5,16 +5,16 @@ https://github.com/egalli64/pyco
 
 Module 4 - Control Flow
 
-Alterate / terminate a loop
 The loop - else statement
 """
 
-# s = "Welcome To Pythonville"
-s = "WelcomeToPythonville"
-print(f"Checking string '{s}'\n")
+# a_string = "WelcomeToPython'sWorld"
+a_string = "Welcome to Python's world"
+print(f"Checking string '{a_string}'\n")
 
-print("Break as soon as a blank is found (for-else):", end=" ")
-for c in s:
+# else runs only if the loop finishes without hitting `break`
+print("Break as soon as a blank is found (for-else)", end=": ")
+for c in a_string:
     if c == " ":
         print()
         break
@@ -23,15 +23,15 @@ for c in s:
 else:
     print("\nNormal exit from loop - no blank has been detected in the string\n")
 
-# same, without for-else
+# equivalent without for-else (explicit flag)
 print("Break as soon as a blank is found (check flag):", end=" ")
-flag = True
-for c in s:
+blank_found = False
+for c in a_string:
     if c == ' ':
         print()
-        flag = False
+        blank_found = True
         break
     else:
         print(c, end="")
-if flag:
+if not blank_found:
     print("\nNormal exit from loop - no blank has been detected in the string\n")
