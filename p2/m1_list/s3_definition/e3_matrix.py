@@ -7,13 +7,13 @@ Module 1 - List
 
 Matrix literal definition
 """
-
-# a squared matrix
-xs = [[1, 2, 3], [3, 4, 5], [6, 7, 8]]
-print(xs)
-print("The central element is:", xs[1][1])
+# a square matrix
+xs = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+print("Square matrix:", xs)
+print("The central element:", xs[1][1])
 
 # a triangular list
 xs = [[1], [2, 3], [4, 5, 6], [7, 8, 9, 10]]
-print(xs)
-print("The bottom right element is:", xs[-1][-1])
+print("Triangular list:", xs)
+print("The bottom right element (positive indexing):", xs[3][3])
+print("The bottom right element (negative indexing):", xs[-1][-1])
